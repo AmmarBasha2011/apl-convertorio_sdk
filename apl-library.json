@@ -1,0 +1,20 @@
+{
+  "name": "convertorio_sdk",
+  "package": "convertorio-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة convertorio_sdk — مكتبة convertorio_sdk للغة APL للغة APL",
+  "description": "مكتبة convertorio_sdk للغة APL. كلمات عربية للغة APL تلف حزمة convertorio_sdk.",
+  "entry": "convertorio_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "convertorio-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "convertorio_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-convertorio_sdk"
+}
